@@ -126,7 +126,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 33.35%
+        TypeScript 33.36%
       </text>
     </g>
   </g><g transform="translate(0, 32)">
@@ -140,7 +140,7 @@
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#f34b7d" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C++ 25.40%
+        C++ 25.39%
       </text>
     </g>
   </g><g transform="translate(0, 96)">
@@ -165,8 +165,8 @@
        <g class="stagger" style="animation-delay: 600ms">
         <path
           data-testid="lang-donut"
-          size="33.35"
-          d="M 165.7117420476711 145.0513754371069 A 56.66666666666667 56.66666666666667 0 0 0 116.66666666666667 60"
+          size="33.36"
+          d="M 165.69389772922554 145.0821857618649 A 56.66666666666667 56.66666666666667 0 0 0 116.66666666666667 60"
           stroke="#3178c6"
           fill="none"
           stroke-width="12">
@@ -177,7 +177,7 @@
         <path
           data-testid="lang-donut"
           size="26.98"
-          d="M 82.41550431651798 161.81053655810229 A 56.66666666666667 56.66666666666667 0 0 0 165.7117420476711 145.0513754371069"
+          d="M 82.38714634929141 161.78900700847262 A 56.66666666666667 56.66666666666667 0 0 0 165.69389772922554 145.0821857618649"
           stroke="#3572A5"
           fill="none"
           stroke-width="12">
@@ -187,8 +187,8 @@
        <g class="stagger" style="animation-delay: 800ms">
         <path
           data-testid="lang-donut"
-          size="25.4"
-          d="M 72.39778867204056 81.29185144159419 A 56.66666666666667 56.66666666666667 0 0 0 82.41550431651798 161.81053655810229"
+          size="25.39"
+          d="M 72.39778867204056 81.29185144159419 A 56.66666666666667 56.66666666666667 0 0 0 82.38714634929141 161.78900700847262"
           stroke="#f34b7d"
           fill="none"
           stroke-width="12">
